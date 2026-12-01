@@ -53,11 +53,6 @@ export const query = graphql`
         gatsbyImageData
       }
     }
-    image8: file(relativePath: { eq: "bitfalls.png" }) {
-      childImageSharp {
-        gatsbyImageData
-      }
-    }
     image9: file(relativePath: { eq: "electrocoin.png" }) {
       childImageSharp {
         gatsbyImageData
@@ -205,11 +200,6 @@ const MembersPage = ({data}) => {
   ];
 
   const temeljniClanovi = [
-    {
-        name: 'Bitfalls',
-        logoUrl: data.image8.childImageSharp.gatsbyImageData,
-        website: 'https://www.linkedin.com/company/bitfalls/about/',
-    },
     {
         name: 'Electrocoin',
         logoUrl: data.image9.childImageSharp.gatsbyImageData,
