@@ -203,7 +203,7 @@ const MembersPage = ({data}) => {
     {
         name: 'Electrocoin',
         logoUrl: data.image9.childImageSharp.gatsbyImageData,
-        website: 'hhttps://electrocoin.eu/',
+        website: 'https://electrocoin.eu/',
     },
     {
         name: 'Druga kozmicka',
