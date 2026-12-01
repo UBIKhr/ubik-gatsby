@@ -78,11 +78,6 @@ export const query = graphql`
         gatsbyImageData
       }
     }
-      image14: file(relativePath: { eq: "bruno.png" }) {
-      childImageSharp {
-        gatsbyImageData
-      }
-    }
     linkedinIcon: file(relativePath: { eq: "linkedin.png" }) {
       childImageSharp {
         gatsbyImageData(layout: FIXED, width: 24, height: 24)
@@ -203,23 +198,6 @@ const MembersPage = ({data}) => {
           {
             name: "LinkedIn",
             link: "https://www.linkedin.com/in/ivan-jelic/",
-            icon: data.linkedinIcon.childImageSharp.gatsbyImageData,
-          },
-        ],
-      },
-      {
-        image: data.image14.childImageSharp.gatsbyImageData,
-        titleperson: 'Bruno Škvorc',
-        textperson: t("upravniOdbor.6.textperson"),
-        socialLinks: [
-          {
-            name: "Email",
-            link: "mailto:bruno@ubik.hr",
-            icon: data.mailIcon.childImageSharp.gatsbyImageData,
-          },
-          {
-            name: "LinkedIn",
-            link: "https://hr.linkedin.com/in/swader",
             icon: data.linkedinIcon.childImageSharp.gatsbyImageData,
           },
         ],
